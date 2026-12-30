@@ -72,8 +72,10 @@ class Item{
 
     }
 
-
-
+    @Override
+    public String toString(){
+        return nome+" - R$ "+preco;
+    }
 
 
 }
