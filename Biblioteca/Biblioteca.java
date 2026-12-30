@@ -23,11 +23,19 @@ public class Biblioteca{
 
 
     public static boolean emprestarPorTitulo(ArrayList<Livros> livros, String titulo) {
-        int pos = buscar(livros, titulo);
-        if (pos == -1) {
+        int pos=buscar(livros, titulo);
+        if (pos==-1) {
             return false;                      // livro não existe
         }
         return livros.get(pos).emprestar();    // true ou false, conforme o livro
+    }
+
+    public static boolean devolverPorTitulo(ArrayList<Livros> livros, String titulo) {
+        int pos=buscar(livros,titulo);
+        if(pos==-1){
+            return false;
+        }
+        return livros.get(pos).devolver();
     }
 
 public static void main(String[] args) {
@@ -36,10 +44,11 @@ public static void main(String[] args) {
     livros.add(new Livros("Iracema"));
     livros.add(new Livros("Senhora"));
 
-    System.out.println(emprestarPorTitulo(livros, "iracema"));        // true
-    System.out.println(emprestarPorTitulo(livros, "iracema"));        // false
-    System.out.println(emprestarPorTitulo(livros, "Quincas Borba"));  // false
-    System.out.println(contarDisponiveis(livros));                    // 2
+    System.out.println(emprestarPorTitulo(livros, "iracema"));   // true
+    System.out.println(devolverPorTitulo(livros, "iracema"));    // true
+    System.out.println(devolverPorTitulo(livros, "iracema"));    // false
+    System.out.println(devolverPorTitulo(livros, "Quincas"));    // false
+    System.out.println(contarDisponiveis(livros));               // 3                
 
     for (Livros l : livros) {
         System.out.println(l);
