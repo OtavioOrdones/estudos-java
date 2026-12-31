@@ -14,7 +14,7 @@ Exercícios de Java e Programação Orientada a Objetos, feitos durante meus est
 
 Requisito: JDK instalado. Exemplo com a pasta Biblioteca:
 
-```
+```bash
 cd Biblioteca
 javac Biblioteca.java
 java Biblioteca
@@ -28,4 +28,4 @@ Herança, polimorfismo, interfaces, exceções e leitura de arquivos.
 
 ## Sobre
 
-Otávio Ordones, estudante de Engenharia de Computação, aprendendo Java e Rust.
+Otávio Ordones, estudante de Engenharia de Computação.
